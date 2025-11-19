@@ -27,7 +27,6 @@
 ;; Employee status
 (define-constant status-active u1)
 (define-constant status-inactive u0)
-
 ;; Payroll status
 (define-constant payroll-pending u0)
 (define-constant payroll-processing u1)
