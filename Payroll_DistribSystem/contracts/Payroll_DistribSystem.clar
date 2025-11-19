@@ -95,7 +95,6 @@
     (+ current u1)
   )
 )
-
 ;; Admin Management
 (define-public (add-administrator (admin principal))
   (begin
