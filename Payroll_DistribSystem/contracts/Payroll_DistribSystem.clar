@@ -130,7 +130,6 @@
     (ok amount)
   )
 )
-
 ;; Employee Management
 (define-public (add-employee (wallet principal) (salary uint) (tax-rate uint) (schedule uint))
   (let
