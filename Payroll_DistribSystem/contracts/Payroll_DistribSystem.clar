@@ -373,6 +373,5 @@
     (ok { gross: gross, tax: tax-amount, net: net-amount })
   )
 )
-
 ;; Initialize contract owner as first admin
 (map-set administrators { admin: contract-owner } { is-active: true })
